@@ -1,31 +1,33 @@
-# I am Bassri
+# Ibrahim
 
-**Mechanical Engineering · Research · Coding · CAD · Chess**
+**Mechanical Engineering · Research · Coding · CAD**
 
-This is my digital notebook. A place for things I build, investigate, design, read, learn, and occasionally abandon.
+A personal notebook for things I build, investigate, design, read, and learn — including projects that are still unfinished.
 
-Projects
+## Projects
 
-Brayton Cycle Analysis — Thermodynamic analysis, computational modelling and parametric studies of a gas turbine cycle.
+Independent and university engineering work.
 
-Manual Coffee Grinder — Mechanical design, planetary gears, conical burrs and CAD assemblies.
+- **[Brayton Cycle Analysis](https://github.com/ibrhim-xjqew/brayton-cycle-analysis)** — Thermodynamic analysis, EES modelling, and parametric studies of a gas-turbine cycle.
+- **[Manual Coffee Grinder](https://github.com/ibrhim-xjqew/manual-coffee-grinder)** — Mechanical design, CAD assemblies, planetary gearing, and conical burrs.
+- **[Al-Hadaf](https://github.com/ibrhim-xjqew/al-hadaf)** — ME218 group project: designing and prototyping a package-delivery vehicle.
+- **[Golden Energy](https://github.com/ibrhim-xjqew/golden-energy)** — A conceptual group project exploring natural hydrogen.
 
-Al-Hadaf — A mechanical design and prototyping project involving package delivery.
+## Notebook
 
-Golden Energy — A conceptual investigation into natural hydrogen extraction and utilization.
+Notes, derivations, worked examples, and ideas worth revisiting.
 
-Notebook
+- **[Engineering Notes](https://github.com/ibrhim-xjqew/engineering-notes)** — Handwritten notes, technical summaries, and worked problems.
+- **[Reading Notes](https://github.com/ibrhim-xjqew/reading-notes)** — Notes and reflections from books.
 
-Engineering Notes — Handwritten notes, derivations, worked problems and technical summaries.
+## Workbench
 
-Reading Notes — Ideas and notes from books I read.
+Experiments, practice, and smaller things built out of curiosity.
 
-Workbench
+- **[CAD Workbench](https://github.com/ibrhim-xjqew/cad-workbench)** — SolidWorks exercises, parts, assemblies, and design experiments.
+- **[C++ Workbench](https://github.com/ibrhim-xjqew/cpp-workbench)** — Small programs and exercises from learning C++.
+- **[Side Quests](https://github.com/ibrhim-xjqew/side-quests)** — Unfinished ideas and curiosity-driven experiments.
 
-CAD Workbench — SolidWorks models, assemblies and design exercises.
+---
 
-C++ Workbench — Programming exercises, experiments and small projects.
-
-Side Quests — Unfinished ideas and curiosity-driven experiments.
-
-You'll find finished projects here, but also experiments, lecture notes, CAD models, small programs, reading notes, and side quests that seemed interesting to me.
+Some projects are complete; others are works in progress. This is a record of the process, not just the finished results.
